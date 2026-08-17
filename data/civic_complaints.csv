@@ -1,0 +1,251 @@
+complaint_text,category,department,urgent_flag
+Water supply timing in Kovaipudur is erratic and unannounced.,Water_Supply,Water Board,0
+It's pitch dark at Ward 12 every night because the streetlight pole is damaged. This poses an immediate danger to pedestrians and vehicles.,Streetlight,Electrical / Public Works,1
+Mosquito breeding near stagnant water at Avinashi Road is causing dengue fears.,Sanitation_PublicHealth,Public Health,0
+Mosquito breeding near stagnant water at Ukkadam is causing dengue fears.,Sanitation_PublicHealth,Public Health,0
+There is an illegal garbage dumping spot near Kovaipudur that keeps growing.,Garbage_Waste,Sanitation,0
+There is an illegal garbage dumping spot near RS Puram that keeps growing.,Garbage_Waste,Sanitation,0
+"Loud construction noise from the school zone continues late into the night, disturbing sleep. Someone could get seriously hurt if this isn't fixed soon.",Noise_Pollution,Enforcement,1
+"The streetlight near Vadavalli has not been working for over a month, making the road unsafe at night.",Streetlight,Electrical / Public Works,0
+I visited Sundarapuram government office three times but the required certificate wasn't issued. A child was almost injured because of this yesterday.,Government_Services,Administrative Services,1
+"Garbage has not been collected on Kovaipudur for over a month, it's overflowing onto the street.",Garbage_Waste,Sanitation,0
+"A building on Ward 12 is being constructed without safety compliance, risk of collapse. This poses an immediate danger to pedestrians and vehicles.",Illegal_Construction,Town Planning,1
+My application submitted at Peelamedu office several days ago still shows no status update.,Government_Services,Administrative Services,0
+"A loose electrical wire is hanging low near Sector 4, posing an electrocution risk. Someone could get seriously hurt if this isn't fixed soon.",Public_Safety,Enforcement / Police Liaison,1
+There is a large pothole on Singanallur that has been there for 3 days. This is an emergency and needs immediate attention.,Pothole,Roads & Highways,1
+Residents of Ramanathapuram are worried about safety due to non-functional streetlights.,Streetlight,Electrical / Public Works,0
+Sector 4 floods every time it rains because the stormwater drain is clogged.,Drainage_Flooding,Stormwater & Drainage,0
+"Garbage has not been collected on the main bus stand for 10 days, it's overflowing onto the street. This is an emergency and needs immediate attention.",Garbage_Waste,Sanitation,1
+An open manhole on Town Hall area has no barricade and is a serious accident risk.,Public_Safety,Enforcement / Police Liaison,0
+Waste collection vehicles have skipped Peelamedu for the third week in a row.,Garbage_Waste,Sanitation,0
+"The streetlight outside Avinashi Road was reported broken last month, still not fixed. A child was almost injured because of this yesterday.",Streetlight,Electrical / Public Works,1
+There is a foul smell near Sector 4 due to an open sewage line. This is an emergency and needs immediate attention.,Sanitation_PublicHealth,Public Health,1
+Waste collection vehicles have skipped the main bus stand for the third week in a row. This poses an immediate danger to pedestrians and vehicles.,Garbage_Waste,Sanitation,1
+Standing water on Gandhipuram for 10 days is becoming a mosquito breeding ground.,Drainage_Flooding,Stormwater & Drainage,0
+the main bus stand floods every time it rains because the stormwater drain is clogged.,Drainage_Flooding,Stormwater & Drainage,0
+"The streetlight near the market street has not been working for almost a month, making the road unsafe at night.",Streetlight,Electrical / Public Works,0
+"Loud construction noise from Ramanathapuram continues late into the night, disturbing sleep.",Noise_Pollution,Enforcement,0
+"Stray dog bites have increased near Sector 4, residents want vaccination drives.",Sanitation_PublicHealth,Public Health,0
+"A building on Kovaipudur is being constructed without safety compliance, risk of collapse.",Illegal_Construction,Town Planning,0
+The water pipeline near Singanallur is leaking and wasting a lot of water.,Water_Supply,Water Board,0
+Standing water on Ward 12 for several days is becoming a mosquito breeding ground. A child was almost injured because of this yesterday.,Drainage_Flooding,Stormwater & Drainage,1
+The drain near Ukkadam is blocked with plastic waste and overflowing during rain.,Drainage_Flooding,Stormwater & Drainage,0
+"Garbage has not been collected on Ward 12 for over a month, it's overflowing onto the street. Someone could get seriously hurt if this isn't fixed soon.",Garbage_Waste,Sanitation,1
+Loudspeakers at events near Vadavalli exceed permitted decibel limits regularly.,Noise_Pollution,Enforcement,0
+Residents of the school zone are worried about safety due to non-functional streetlights.,Streetlight,Electrical / Public Works,0
+"A deep pothole opened up on RS Puram after the rain, it's a danger to two-wheelers.",Pothole,Roads & Highways,0
+"The streetlight outside Ukkadam was reported broken last month, still not fixed.",Streetlight,Electrical / Public Works,0
+A burst water pipe on Gandhipuram has been flooding the street for a week. This is an emergency and needs immediate attention.,Water_Supply,Water Board,1
+"An abandoned, damaged building on Sector 4 looks unstable and could collapse anytime.",Public_Safety,Enforcement / Police Liaison,0
+The online portal for services at Town Hall area has been down for several days.,Government_Services,Administrative Services,0
+There have been two accidents this month at the unmarked junction near Sundarapuram.,Public_Safety,Enforcement / Police Liaison,0
+A factory near Kovaipudur runs generators all night causing noise pollution.,Noise_Pollution,Enforcement,0
+"An abandoned, damaged building on RS Puram looks unstable and could collapse anytime.",Public_Safety,Enforcement / Police Liaison,0
+"A loose electrical wire is hanging low near Race Course Road, posing an electrocution risk.",Public_Safety,Enforcement / Police Liaison,0
+Rotting garbage near Singanallur is causing a terrible smell and health concerns.,Garbage_Waste,Sanitation,0
+There has been no water supply in Race Course Road for a week.,Water_Supply,Water Board,0
+Residents suspect the new structure on Town Hall area violates zoning rules.,Illegal_Construction,Town Planning,0
+There have been two accidents this month at the unmarked junction near Ramanathapuram.,Public_Safety,Enforcement / Police Liaison,0
+The community health worker at Town Hall area PHC needs more medical supplies urgently.,Sanitation_PublicHealth,Public Health,0
+There is a foul smell near Vadavalli due to an open sewage line.,Sanitation_PublicHealth,Public Health,0
+Potholes on Peelamedu have not been fixed despite multiple complaints.,Pothole,Roads & Highways,0
+"The road near Sundarapuram is full of potholes, damaging vehicles daily.",Pothole,Roads & Highways,0
+Residents suspect the new structure on Vadavalli violates zoning rules.,Illegal_Construction,Town Planning,0
+The main road at Sector 4 has crater-sized potholes causing traffic jams.,Pothole,Roads & Highways,0
+The drain near Kovaipudur is blocked with plastic waste and overflowing during rain.,Drainage_Flooding,Stormwater & Drainage,0
+The online portal for services at the market street has been down for 3 days.,Government_Services,Administrative Services,0
+"Garbage has not been collected on RS Puram for 10 days, it's overflowing onto the street. This is an emergency and needs immediate attention.",Garbage_Waste,Sanitation,1
+"Loud construction noise from Avinashi Road continues late into the night, disturbing sleep.",Noise_Pollution,Enforcement,0
+Potholes on RS Puram have not been fixed despite multiple complaints.,Pothole,Roads & Highways,0
+There has been no water supply in Ward 12 for 3 days.,Water_Supply,Water Board,0
+"The streetlight near the school zone has not been working for several days, making the road unsafe at night.",Streetlight,Electrical / Public Works,0
+Residents suspect the new structure on Kovaipudur violates zoning rules. Someone could get seriously hurt if this isn't fixed soon.,Illegal_Construction,Town Planning,1
+My application submitted at the market street office five days ago still shows no status update. This is an emergency and needs immediate attention.,Government_Services,Administrative Services,1
+Water supply timing in Sector 4 is erratic and unannounced.,Water_Supply,Water Board,0
+"The streetlight outside Race Course Road was reported broken last month, still not fixed.",Streetlight,Electrical / Public Works,0
+Loudspeakers at events near Gandhipuram exceed permitted decibel limits regularly.,Noise_Pollution,Enforcement,0
+"Stray dog bites have increased near the main bus stand, residents want vaccination drives.",Sanitation_PublicHealth,Public Health,0
+Bars near Gandhipuram play loud music past midnight despite complaints.,Noise_Pollution,Enforcement,0
+Standing water on the main bus stand for a week is becoming a mosquito breeding ground.,Drainage_Flooding,Stormwater & Drainage,0
+My application submitted at the school zone office over a month ago still shows no status update.,Government_Services,Administrative Services,0
+There is a large pothole on Gandhipuram that has been there for a week.,Pothole,Roads & Highways,0
+Unauthorized construction at RS Puram is blocking the natural water flow.,Illegal_Construction,Town Planning,0
+The garbage bin near Ukkadam is overflowing and attracting stray animals.,Garbage_Waste,Sanitation,0
+Construction on the market street has encroached onto the public footpath.,Illegal_Construction,Town Planning,0
+Construction on Gandhipuram has encroached onto the public footpath.,Illegal_Construction,Town Planning,0
+Sewage water is backing up onto Town Hall area due to a blocked drain.,Drainage_Flooding,Stormwater & Drainage,0
+"Residents of the school zone are getting discoloured, unsafe-looking tap water.",Water_Supply,Water Board,0
+An open manhole on Ramanathapuram has no barricade and is a serious accident risk.,Public_Safety,Enforcement / Police Liaison,0
+There is an illegal garbage dumping spot near Ramanathapuram that keeps growing.,Garbage_Waste,Sanitation,0
+Residents suspect the new structure on Ward 12 violates zoning rules.,Illegal_Construction,Town Planning,0
+The online portal for services at Ramanathapuram has been down for a week.,Government_Services,Administrative Services,0
+There has been no water supply in Town Hall area for almost a month.,Water_Supply,Water Board,0
+"A deep pothole opened up on Vadavalli after the rain, it's a danger to two-wheelers.",Pothole,Roads & Highways,0
+The main road at Town Hall area has crater-sized potholes causing traffic jams.,Pothole,Roads & Highways,0
+The drain near Ward 12 is blocked with plastic waste and overflowing during rain. A child was almost injured because of this yesterday.,Drainage_Flooding,Stormwater & Drainage,1
+"A loose electrical wire is hanging low near Kovaipudur, posing an electrocution risk.",Public_Safety,Enforcement / Police Liaison,0
+"Loud construction noise from the main bus stand continues late into the night, disturbing sleep.",Noise_Pollution,Enforcement,0
+I visited Avinashi Road government office three times but the required certificate wasn't issued.,Government_Services,Administrative Services,0
+No one at the Race Course Road office is able to explain why my pension application is delayed. This poses an immediate danger to pedestrians and vehicles.,Government_Services,Administrative Services,1
+I was asked for an undocumented extra fee at the Sundarapuram municipal office.,Government_Services,Administrative Services,0
+Potholes on Ganapathy have not been fixed despite multiple complaints.,Pothole,Roads & Highways,0
+Race Course Road floods every time it rains because the stormwater drain is clogged.,Drainage_Flooding,Stormwater & Drainage,0
+Residents of the market street are worried about safety due to non-functional streetlights.,Streetlight,Electrical / Public Works,0
+Residents of Peelamedu are worried about safety due to non-functional streetlights. This poses an immediate danger to pedestrians and vehicles.,Streetlight,Electrical / Public Works,1
+Traffic honking near Town Hall area school is a constant disturbance during class hours.,Noise_Pollution,Enforcement,0
+There have been two accidents this month at the unmarked junction near the main bus stand.,Public_Safety,Enforcement / Police Liaison,0
+"The streetlight outside Sector 4 was reported broken last month, still not fixed.",Streetlight,Electrical / Public Works,0
+"The road near Ward 12 is full of potholes, damaging vehicles daily.",Pothole,Roads & Highways,0
+I was asked for an undocumented extra fee at the Vadavalli municipal office.,Government_Services,Administrative Services,0
+"Stray dog bites have increased near Kovaipudur, residents want vaccination drives.",Sanitation_PublicHealth,Public Health,0
+Unauthorized construction at Singanallur is blocking the natural water flow.,Illegal_Construction,Town Planning,0
+The main road at Ward 12 has crater-sized potholes causing traffic jams.,Pothole,Roads & Highways,0
+The garbage bin near the market street is overflowing and attracting stray animals.,Garbage_Waste,Sanitation,0
+A factory near Town Hall area runs generators all night causing noise pollution.,Noise_Pollution,Enforcement,0
+Water supply timing in Ukkadam is erratic and unannounced.,Water_Supply,Water Board,0
+Loudspeakers at events near Sundarapuram exceed permitted decibel limits regularly. A child was almost injured because of this yesterday.,Noise_Pollution,Enforcement,1
+An illegal extension is being built on Singanallur without any approved plan. This poses an immediate danger to pedestrians and vehicles.,Illegal_Construction,Town Planning,1
+"A deep pothole opened up on Peelamedu after the rain, it's a danger to two-wheelers.",Pothole,Roads & Highways,0
+The garbage bin near Singanallur is overflowing and attracting stray animals.,Garbage_Waste,Sanitation,0
+An illegal extension is being built on Race Course Road without any approved plan. This poses an immediate danger to pedestrians and vehicles.,Illegal_Construction,Town Planning,1
+A burst water pipe on RS Puram has been flooding the street for 3 days.,Water_Supply,Water Board,0
+"A loose electrical wire is hanging low near Avinashi Road, posing an electrocution risk.",Public_Safety,Enforcement / Police Liaison,0
+Unauthorized construction at the school zone is blocking the natural water flow.,Illegal_Construction,Town Planning,0
+"An abandoned, damaged building on the market street looks unstable and could collapse anytime. This is an emergency and needs immediate attention.",Public_Safety,Enforcement / Police Liaison,1
+There have been two accidents this month at the unmarked junction near Ganapathy.,Public_Safety,Enforcement / Police Liaison,0
+"A loose electrical wire is hanging low near Ward 12, posing an electrocution risk.",Public_Safety,Enforcement / Police Liaison,0
+"The road near the main bus stand is full of potholes, damaging vehicles daily.",Pothole,Roads & Highways,0
+"The pedestrian crossing near Vadavalli school has no signal, kids cross a busy road unsafely. Someone could get seriously hurt if this isn't fixed soon.",Public_Safety,Enforcement / Police Liaison,1
+There is a large pothole on the school zone that has been there for 3 days.,Pothole,Roads & Highways,0
+Bars near Ward 12 play loud music past midnight despite complaints.,Noise_Pollution,Enforcement,0
+Sewage water is backing up onto Avinashi Road due to a blocked drain.,Drainage_Flooding,Stormwater & Drainage,0
+The online portal for services at Sector 4 has been down for several days. This is an emergency and needs immediate attention.,Government_Services,Administrative Services,1
+An open manhole on Ganapathy has no barricade and is a serious accident risk.,Public_Safety,Enforcement / Police Liaison,0
+I visited the school zone government office three times but the required certificate wasn't issued.,Government_Services,Administrative Services,0
+Water supply timing in Singanallur is erratic and unannounced.,Water_Supply,Water Board,0
+The water pipeline near Avinashi Road is leaking and wasting a lot of water.,Water_Supply,Water Board,0
+"An abandoned, damaged building on Ramanathapuram looks unstable and could collapse anytime.",Public_Safety,Enforcement / Police Liaison,0
+"Heavy rain caused severe flooding on Singanallur, homes are at risk of water entering.",Drainage_Flooding,Stormwater & Drainage,0
+An illegal extension is being built on Town Hall area without any approved plan.,Illegal_Construction,Town Planning,0
+The community health worker at Ramanathapuram PHC needs more medical supplies urgently.,Sanitation_PublicHealth,Public Health,0
+The main road at Race Course Road has crater-sized potholes causing traffic jams.,Pothole,Roads & Highways,0
+The drain near RS Puram is blocked with plastic waste and overflowing during rain.,Drainage_Flooding,Stormwater & Drainage,0
+"Residents of Town Hall area are getting discoloured, unsafe-looking tap water.",Water_Supply,Water Board,0
+Waste collection vehicles have skipped Saibaba Colony for the third week in a row.,Garbage_Waste,Sanitation,0
+I visited Saibaba Colony government office three times but the required certificate wasn't issued.,Government_Services,Administrative Services,0
+Potholes on Ward 12 have not been fixed despite multiple complaints.,Pothole,Roads & Highways,0
+An open manhole on Kovaipudur has no barricade and is a serious accident risk.,Public_Safety,Enforcement / Police Liaison,0
+"The pedestrian crossing near RS Puram school has no signal, kids cross a busy road unsafely. Someone could get seriously hurt if this isn't fixed soon.",Public_Safety,Enforcement / Police Liaison,1
+It's pitch dark at Gandhipuram every night because the streetlight pole is damaged.,Streetlight,Electrical / Public Works,0
+"The pedestrian crossing near Ganapathy school has no signal, kids cross a busy road unsafely.",Public_Safety,Enforcement / Police Liaison,0
+"A building on Vadavalli is being constructed without safety compliance, risk of collapse.",Illegal_Construction,Town Planning,0
+There is a foul smell near Town Hall area due to an open sewage line.,Sanitation_PublicHealth,Public Health,0
+The community health worker at Race Course Road PHC needs more medical supplies urgently.,Sanitation_PublicHealth,Public Health,0
+My application submitted at Town Hall area office five days ago still shows no status update.,Government_Services,Administrative Services,0
+"The streetlight near Avinashi Road has not been working for five days, making the road unsafe at night. This is an emergency and needs immediate attention.",Streetlight,Electrical / Public Works,1
+The water pipeline near the school zone is leaking and wasting a lot of water. A child was almost injured because of this yesterday.,Water_Supply,Water Board,1
+The public toilet near Ganapathy is unhygienic and has not been cleaned in 3 days.,Sanitation_PublicHealth,Public Health,0
+Several streetlights on the market street are flickering or completely dead.,Streetlight,Electrical / Public Works,0
+"The road near Ganapathy is full of potholes, damaging vehicles daily.",Pothole,Roads & Highways,0
+The public toilet near Vadavalli is unhygienic and has not been cleaned in two weeks.,Sanitation_PublicHealth,Public Health,0
+Residents suspect the new structure on RS Puram violates zoning rules.,Illegal_Construction,Town Planning,0
+Construction on the school zone has encroached onto the public footpath.,Illegal_Construction,Town Planning,0
+A burst water pipe on Sundarapuram has been flooding the street for several days. This poses an immediate danger to pedestrians and vehicles.,Water_Supply,Water Board,1
+"Heavy rain caused severe flooding on Avinashi Road, homes are at risk of water entering.",Drainage_Flooding,Stormwater & Drainage,0
+The water pipeline near Vadavalli is leaking and wasting a lot of water.,Water_Supply,Water Board,0
+"A deep pothole opened up on Saibaba Colony after the rain, it's a danger to two-wheelers.",Pothole,Roads & Highways,0
+No one at the the main bus stand office is able to explain why my pension application is delayed.,Government_Services,Administrative Services,0
+The garbage bin near Kovaipudur is overflowing and attracting stray animals.,Garbage_Waste,Sanitation,0
+Loudspeakers at events near RS Puram exceed permitted decibel limits regularly.,Noise_Pollution,Enforcement,0
+"Stray dog bites have increased near Sundarapuram, residents want vaccination drives.",Sanitation_PublicHealth,Public Health,0
+"An abandoned, damaged building on Peelamedu looks unstable and could collapse anytime.",Public_Safety,Enforcement / Police Liaison,0
+Loudspeakers at events near the market street exceed permitted decibel limits regularly.,Noise_Pollution,Enforcement,0
+The water pipeline near Town Hall area is leaking and wasting a lot of water. Someone could get seriously hurt if this isn't fixed soon.,Water_Supply,Water Board,1
+Traffic honking near Singanallur school is a constant disturbance during class hours.,Noise_Pollution,Enforcement,0
+A burst water pipe on Peelamedu has been flooding the street for two weeks.,Water_Supply,Water Board,0
+Mosquito breeding near stagnant water at Saibaba Colony is causing dengue fears. Someone could get seriously hurt if this isn't fixed soon.,Sanitation_PublicHealth,Public Health,1
+Traffic honking near Peelamedu school is a constant disturbance during class hours.,Noise_Pollution,Enforcement,0
+"Residents of Peelamedu are getting discoloured, unsafe-looking tap water.",Water_Supply,Water Board,0
+"Residents of Ganapathy are getting discoloured, unsafe-looking tap water.",Water_Supply,Water Board,0
+Bars near Vadavalli play loud music past midnight despite complaints. This poses an immediate danger to pedestrians and vehicles.,Noise_Pollution,Enforcement,1
+Mosquito breeding near stagnant water at Gandhipuram is causing dengue fears.,Sanitation_PublicHealth,Public Health,0
+Sewage water is backing up onto Ukkadam due to a blocked drain.,Drainage_Flooding,Stormwater & Drainage,0
+It's pitch dark at Singanallur every night because the streetlight pole is damaged.,Streetlight,Electrical / Public Works,0
+The public toilet near Sundarapuram is unhygienic and has not been cleaned in two weeks. This poses an immediate danger to pedestrians and vehicles.,Sanitation_PublicHealth,Public Health,1
+I was asked for an undocumented extra fee at the the market street municipal office.,Government_Services,Administrative Services,0
+"Stray dog bites have increased near Race Course Road, residents want vaccination drives.",Sanitation_PublicHealth,Public Health,0
+An illegal extension is being built on Ganapathy without any approved plan. This is an emergency and needs immediate attention.,Illegal_Construction,Town Planning,1
+There has been no water supply in Peelamedu for over a month.,Water_Supply,Water Board,0
+Rotting garbage near the main bus stand is causing a terrible smell and health concerns.,Garbage_Waste,Sanitation,0
+I was asked for an undocumented extra fee at the Ganapathy municipal office.,Government_Services,Administrative Services,0
+I visited Singanallur government office three times but the required certificate wasn't issued.,Government_Services,Administrative Services,0
+The public toilet near Singanallur is unhygienic and has not been cleaned in over a month.,Sanitation_PublicHealth,Public Health,0
+"Residents of Kovaipudur are getting discoloured, unsafe-looking tap water.",Water_Supply,Water Board,0
+Bars near Singanallur play loud music past midnight despite complaints.,Noise_Pollution,Enforcement,0
+Rotting garbage near Ramanathapuram is causing a terrible smell and health concerns. A child was almost injured because of this yesterday.,Garbage_Waste,Sanitation,1
+Potholes on Town Hall area have not been fixed despite multiple complaints. A child was almost injured because of this yesterday.,Pothole,Roads & Highways,1
+Several streetlights on Ramanathapuram are flickering or completely dead.,Streetlight,Electrical / Public Works,0
+Bars near Sector 4 play loud music past midnight despite complaints. This is an emergency and needs immediate attention.,Noise_Pollution,Enforcement,1
+An illegal extension is being built on Vadavalli without any approved plan.,Illegal_Construction,Town Planning,0
+No one at the the market street office is able to explain why my pension application is delayed.,Government_Services,Administrative Services,0
+A burst water pipe on Singanallur has been flooding the street for almost a month.,Water_Supply,Water Board,0
+It's pitch dark at Saibaba Colony every night because the streetlight pole is damaged.,Streetlight,Electrical / Public Works,0
+I was asked for an undocumented extra fee at the the school zone municipal office.,Government_Services,Administrative Services,0
+Standing water on Vadavalli for 3 days is becoming a mosquito breeding ground. This poses an immediate danger to pedestrians and vehicles.,Drainage_Flooding,Stormwater & Drainage,1
+There is an illegal garbage dumping spot near the school zone that keeps growing.,Garbage_Waste,Sanitation,0
+"Heavy rain caused severe flooding on the school zone, homes are at risk of water entering. This is an emergency and needs immediate attention.",Drainage_Flooding,Stormwater & Drainage,1
+"Heavy rain caused severe flooding on RS Puram, homes are at risk of water entering.",Drainage_Flooding,Stormwater & Drainage,0
+Town Hall area floods every time it rains because the stormwater drain is clogged.,Drainage_Flooding,Stormwater & Drainage,0
+Waste collection vehicles have skipped Vadavalli for the third week in a row.,Garbage_Waste,Sanitation,0
+A factory near Avinashi Road runs generators all night causing noise pollution.,Noise_Pollution,Enforcement,0
+There is a foul smell near the school zone due to an open sewage line.,Sanitation_PublicHealth,Public Health,0
+Rotting garbage near Avinashi Road is causing a terrible smell and health concerns. Someone could get seriously hurt if this isn't fixed soon.,Garbage_Waste,Sanitation,1
+A factory near Saibaba Colony runs generators all night causing noise pollution.,Noise_Pollution,Enforcement,0
+The online portal for services at Singanallur has been down for almost a month.,Government_Services,Administrative Services,0
+It's pitch dark at Ramanathapuram every night because the streetlight pole is damaged.,Streetlight,Electrical / Public Works,0
+Unauthorized construction at Race Course Road is blocking the natural water flow.,Illegal_Construction,Town Planning,0
+Several streetlights on Ukkadam are flickering or completely dead.,Streetlight,Electrical / Public Works,0
+No one at the Ward 12 office is able to explain why my pension application is delayed.,Government_Services,Administrative Services,0
+"The streetlight near Sector 4 has not been working for almost a month, making the road unsafe at night.",Streetlight,Electrical / Public Works,0
+The garbage bin near Avinashi Road is overflowing and attracting stray animals. This poses an immediate danger to pedestrians and vehicles.,Garbage_Waste,Sanitation,1
+The main road at the school zone has crater-sized potholes causing traffic jams.,Pothole,Roads & Highways,0
+The drain near Avinashi Road is blocked with plastic waste and overflowing during rain.,Drainage_Flooding,Stormwater & Drainage,0
+"The pedestrian crossing near Ukkadam school has no signal, kids cross a busy road unsafely.",Public_Safety,Enforcement / Police Liaison,0
+There is a large pothole on Town Hall area that has been there for over a month.,Pothole,Roads & Highways,0
+The community health worker at Sundarapuram PHC needs more medical supplies urgently.,Sanitation_PublicHealth,Public Health,0
+There has been no water supply in Avinashi Road for 10 days.,Water_Supply,Water Board,0
+"The streetlight outside Ganapathy was reported broken last month, still not fixed.",Streetlight,Electrical / Public Works,0
+A factory near Peelamedu runs generators all night causing noise pollution.,Noise_Pollution,Enforcement,0
+There is an illegal garbage dumping spot near Saibaba Colony that keeps growing.,Garbage_Waste,Sanitation,0
+An open manhole on Ward 12 has no barricade and is a serious accident risk.,Public_Safety,Enforcement / Police Liaison,0
+Construction on Ramanathapuram has encroached onto the public footpath.,Illegal_Construction,Town Planning,0
+"A building on Ramanathapuram is being constructed without safety compliance, risk of collapse.",Illegal_Construction,Town Planning,0
+"The road near Town Hall area is full of potholes, damaging vehicles daily.",Pothole,Roads & Highways,0
+Several streetlights on Sector 4 are flickering or completely dead.,Streetlight,Electrical / Public Works,0
+"Heavy rain caused severe flooding on Kovaipudur, homes are at risk of water entering.",Drainage_Flooding,Stormwater & Drainage,0
+"Loud construction noise from Singanallur continues late into the night, disturbing sleep.",Noise_Pollution,Enforcement,0
+My application submitted at Race Course Road office 3 days ago still shows no status update.,Government_Services,Administrative Services,0
+Sewage water is backing up onto the main bus stand due to a blocked drain.,Drainage_Flooding,Stormwater & Drainage,0
+Rotting garbage near Ganapathy is causing a terrible smell and health concerns. This poses an immediate danger to pedestrians and vehicles.,Garbage_Waste,Sanitation,1
+Several streetlights on Peelamedu are flickering or completely dead.,Streetlight,Electrical / Public Works,0
+The community health worker at Saibaba Colony PHC needs more medical supplies urgently. This is an emergency and needs immediate attention.,Sanitation_PublicHealth,Public Health,1
+Waste collection vehicles have skipped RS Puram for the third week in a row.,Garbage_Waste,Sanitation,0
+"Garbage has not been collected on Sector 4 for over a month, it's overflowing onto the street. Someone could get seriously hurt if this isn't fixed soon.",Garbage_Waste,Sanitation,1
+No one at the Sector 4 office is able to explain why my pension application is delayed.,Government_Services,Administrative Services,0
+Traffic honking near Saibaba Colony school is a constant disturbance during class hours.,Noise_Pollution,Enforcement,0
+Sewage water is backing up onto Kovaipudur due to a blocked drain.,Drainage_Flooding,Stormwater & Drainage,0
+"A building on Gandhipuram is being constructed without safety compliance, risk of collapse.",Illegal_Construction,Town Planning,0
+The public toilet near Ramanathapuram is unhygienic and has not been cleaned in several days.,Sanitation_PublicHealth,Public Health,0
+Traffic honking near the main bus stand school is a constant disturbance during class hours.,Noise_Pollution,Enforcement,0
+Construction on Ward 12 has encroached onto the public footpath.,Illegal_Construction,Town Planning,0
+Water supply timing in Saibaba Colony is erratic and unannounced.,Water_Supply,Water Board,0
+There is a foul smell near the main bus stand due to an open sewage line.,Sanitation_PublicHealth,Public Health,0
+Residents of Ward 12 are worried about safety due to non-functional streetlights.,Streetlight,Electrical / Public Works,0
+"A deep pothole opened up on Ramanathapuram after the rain, it's a danger to two-wheelers. A child was almost injured because of this yesterday.",Pothole,Roads & Highways,1
+Ukkadam floods every time it rains because the stormwater drain is clogged. A child was almost injured because of this yesterday.,Drainage_Flooding,Stormwater & Drainage,1
+Standing water on Saibaba Colony for 10 days is becoming a mosquito breeding ground.,Drainage_Flooding,Stormwater & Drainage,0
+Mosquito breeding near stagnant water at RS Puram is causing dengue fears.,Sanitation_PublicHealth,Public Health,0
+There have been two accidents this month at the unmarked junction near Ward 12.,Public_Safety,Enforcement / Police Liaison,0
+Unauthorized construction at Ramanathapuram is blocking the natural water flow.,Illegal_Construction,Town Planning,0
+There is a large pothole on Saibaba Colony that has been there for two weeks.,Pothole,Roads & Highways,0
+"The pedestrian crossing near Ward 12 school has no signal, kids cross a busy road unsafely.",Public_Safety,Enforcement / Police Liaison,0
